@@ -19,6 +19,9 @@ AlternateVectors = "54ac12d0-05a3-433d-adfa-205158e8d514"
 ["0.1.4-0.3"]
 DataInterpolations = "82cc6244-b520-54b8-b5a6-8a565e85f1d0"
 
+["0.10.3-0"]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
 ["0.2-0"]
 PatternVectors = "92638b5e-77be-42fd-8598-99573a47aaa0"
 

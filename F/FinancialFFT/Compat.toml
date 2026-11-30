@@ -19,6 +19,9 @@ AlternateVectors = "0.1"
 DataInterpolations = "4"
 Interpolations = "0.10.1-0.15"
 
+["0.10.3-0"]
+LinearAlgebra = "1"
+
 ["0.2"]
 FinancialMonteCarlo = "0.5.1-0.5"
 PatternVectors = "0.1.4-0.1"
