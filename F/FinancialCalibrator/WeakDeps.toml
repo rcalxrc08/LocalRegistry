@@ -6,3 +6,6 @@ Mooncake = "da2b9cff-9c12-43a0-ae48-6db2b0edb7d6"
 
 ["0.4.4-0"]
 Reactant = "3c362404-f566-11ee-1572-e11a4b42c853"
+
+["0.4.7-0"]
+FinancialFFT = "ccc4acef-1676-4a84-946d-4093fe376f06"
