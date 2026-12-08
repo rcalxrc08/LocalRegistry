@@ -75,5 +75,10 @@ FinancialFFT = "0.8-0.9"
 FinancialFFT = "0.8-0.10"
 
 ["0.7.4-0"]
-FinancialMonteCarlo = "0.10.3-0.10"
 PatternVectors = "0.1.12-0.1"
+
+["0.7.4-0.7"]
+FinancialMonteCarlo = "0.10.3-0.10"
+
+["0.8-0"]
+FinancialMonteCarlo = "0.11"
