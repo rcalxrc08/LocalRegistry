@@ -8,5 +8,6 @@ description = "My private registry"
 54ac12d0-05a3-433d-adfa-205158e8d514 = { name = "AlternateVectors", path = "A/AlternateVectors" }
 60ce4190-d1b0-11e9-1cf6-9f8fd6ff6838 = { name = "FinancialCalibrator", path = "F/FinancialCalibrator" }
 92638b5e-77be-42fd-8598-99573a47aaa0 = { name = "PatternVectors", path = "P/PatternVectors" }
+af029175-add0-461f-9561-1d9cd36e3f1f = { name = "FinancialClosedForms", path = "F/FinancialClosedForms" }
 ccc4acef-1676-4a84-946d-4093fe376f06 = { name = "FinancialFFT", path = "F/FinancialFFT" }
 e6fc01e8-e6d3-4c93-80cb-ea8d1c9bc714 = { name = "VibratoMonteCarlo", path = "V/VibratoMonteCarlo" }
