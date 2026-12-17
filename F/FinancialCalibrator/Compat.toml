@@ -16,6 +16,12 @@ julia = "1.10.0-1"
 FinancialMonteCarlo = "0.10"
 FinancialToolbox = "0.8"
 
-["0.4.4-0"]
+["0.4.4-0.4"]
 FinancialMonteCarlo = "0.10.1-0.10"
 FinancialToolbox = "0.8.3-0.8"
+
+["0.5-0"]
+ArraysOfArrays = "1.5.0-1"
+FinancialClosedForms = "0.1.4-0.1"
+FinancialMonteCarlo = "0.10.1-0.11"
+FinancialToolbox = "0.8.7-0.8"
