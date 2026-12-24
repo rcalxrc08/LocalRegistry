@@ -5,7 +5,6 @@ ChainRulesCore = "1"
 Dates = "1"
 DifferentiationInterface = "0.6.1-0.7"
 Downloads = "1"
-ImplicitDifferentiation = "0.9"
 JSON = ["0.21", "1"]
 LinearAlgebra = "1"
 Optim = "2.3.2-2"
@@ -15,6 +14,9 @@ julia = "1.10.0-1"
 ["0-0.4.3"]
 FinancialMonteCarlo = "0.10"
 FinancialToolbox = "0.8"
+
+["0-0.7.0"]
+ImplicitDifferentiation = "0.9"
 
 ["0.4.4-0.4"]
 FinancialMonteCarlo = "0.10.1-0.10"
@@ -39,3 +41,6 @@ FinancialToolbox = "0.8.9-0.8"
 ["0.7-0"]
 CommonSolve = "0.2"
 FinancialMonteCarlo = "0.12.2-0.12"
+
+["0.7.1-0"]
+ImplicitDifferentiation = "0.9.5-0.9"
