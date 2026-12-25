@@ -37,8 +37,11 @@ FinancialToolbox = "0.8.9-0.8"
 ["0.11.1-0"]
 PatternVectors = "0.1.16-0.1"
 
-["0.11.4-0"]
+["0.11.4-0.11.6"]
 FinancialMonteCarlo = "0.12.2-0.12"
+
+["0.11.7-0"]
+FinancialMonteCarlo = "0.12.4-0.12"
 
 ["0.2"]
 FinancialMonteCarlo = "0.5.1-0.5"
