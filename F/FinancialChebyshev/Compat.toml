@@ -14,5 +14,8 @@ FinancialMonteCarlo = "0.12"
 ["0.2.0"]
 FinancialMonteCarlo = "0.12.2-0.12"
 
-["0.2.1-0"]
+["0.2.1"]
 FinancialMonteCarlo = "0.12.4-0.12"
+
+["0.2.2-0"]
+FinancialMonteCarlo = "0.13"
