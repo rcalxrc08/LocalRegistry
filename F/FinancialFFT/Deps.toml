@@ -25,6 +25,9 @@ LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 ["0.11-0"]
 FinancialToolbox = "2edd74a5-e968-5e45-af77-76d29aa6a478"
 
+["0.11.9-0"]
+FinancialClosedForms = "af029175-add0-461f-9561-1d9cd36e3f1f"
+
 ["0.2-0"]
 PatternVectors = "92638b5e-77be-42fd-8598-99573a47aaa0"
 
