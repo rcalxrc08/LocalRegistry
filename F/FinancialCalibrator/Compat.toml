@@ -9,7 +9,6 @@ JSON = ["0.21", "1"]
 LinearAlgebra = "1"
 Optim = "2.3.2-2"
 Statistics = "1"
-julia = "1.10.0-1"
 
 ["0-0.4.3"]
 FinancialMonteCarlo = "0.10"
@@ -17,6 +16,9 @@ FinancialToolbox = "0.8"
 
 ["0-0.7.0"]
 ImplicitDifferentiation = "0.9"
+
+["0-0.7.3"]
+julia = "1.10.0-1"
 
 ["0.4.4-0.4"]
 FinancialMonteCarlo = "0.10.1-0.10"
@@ -50,3 +52,6 @@ ImplicitDifferentiation = "0.9.5-0.9"
 ["0.7.3-0"]
 FinancialMonteCarlo = "0.13"
 FinancialToolbox = "0.8.12-0.8"
+
+["0.7.4-0"]
+julia = "1.11.0-1"
