@@ -17,3 +17,7 @@ ArraysOfArrays = "65a8f2f4-9b39-5baf-92e2-a9cc46fdf018"
 
 ["0.12.2-0"]
 CommonSolve = "38540f10-b2f7-11e9-35d8-d573e4eb0ff2"
+
+["0.13.1-0"]
+FinancialToolbox = "2edd74a5-e968-5e45-af77-76d29aa6a478"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
