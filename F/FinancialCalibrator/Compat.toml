@@ -29,10 +29,12 @@ FinancialMonteCarlo = "0.10.1-0.11"
 
 ["0.5-0"]
 ArraysOfArrays = "1.5.0-1"
-FinancialClosedForms = "0.1.4-0.1"
 
 ["0.5-0.6.1"]
 FinancialToolbox = "0.8.7-0.8"
+
+["0.5-0.7.4"]
+FinancialClosedForms = "0.1.4-0.1"
 
 ["0.6"]
 FinancialMonteCarlo = "0.12"
@@ -50,8 +52,14 @@ FinancialMonteCarlo = "0.12.2-0.12"
 ImplicitDifferentiation = "0.9.5-0.9"
 
 ["0.7.3-0"]
-FinancialMonteCarlo = "0.13"
 FinancialToolbox = "0.8.12-0.8"
+
+["0.7.3-0.7.4"]
+FinancialMonteCarlo = "0.13"
 
 ["0.7.4-0"]
 julia = "1.11.0-1"
+
+["0.7.5-0"]
+FinancialClosedForms = "0.1.9-0.1"
+FinancialMonteCarlo = "0.13.1-0.13"
