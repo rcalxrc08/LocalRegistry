@@ -25,6 +25,9 @@ LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 ["0.11-0"]
 FinancialToolbox = "2edd74a5-e968-5e45-af77-76d29aa6a478"
 
+["0.11.12-0"]
+Accessors = "7d9f7c33-5ae7-4f3b-8dc6-eff91059b697"
+
 ["0.11.9-0"]
 FinancialClosedForms = "af029175-add0-461f-9561-1d9cd36e3f1f"
 
