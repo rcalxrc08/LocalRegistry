@@ -1,3 +1,6 @@
+["0.10.5-0"]
+HyperDualNumbers = "4.2.0-5"
+
 ["0.2-0"]
 DualNumbers = "0.5-0.6"
 ForwardDiff = ["0.10", "1"]
@@ -12,4 +15,6 @@ TaylorSeries = "0.12-0.23"
 
 ["0.9-0"]
 EnzymeCore = "0.8"
+
+["0.9-0.10.4"]
 HyperDualNumbers = "4.2.0-4"
