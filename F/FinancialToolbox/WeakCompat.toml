@@ -12,5 +12,8 @@ TaylorSeries = ["0.10-0.12", "0.20", "0.23"]
 ["0-0.8.9"]
 HyperDualNumbers = "4"
 
-["0.8.10-0"]
+["0.8.10-0.8.13"]
 HyperDualNumbers = "4.2.0-4"
+
+["0.8.14-0"]
+HyperDualNumbers = "4.2.0-5"
